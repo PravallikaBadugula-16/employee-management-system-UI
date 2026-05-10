@@ -1,0 +1,9 @@
+.app-container {
+  padding: 30px;
+  background-color: #f2f4f7;
+  min-height: 100vh;
+}
+
+.page-title {
+  margin-bottom: 20px;
+}

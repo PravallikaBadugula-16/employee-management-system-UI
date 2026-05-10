@@ -1,0 +1,45 @@
+.expanded-panel {
+  background: #f9fafb;
+  padding: 16px;
+  /* border-left: 4px solid #2563eb; */
+}
+
+
+.input-row {
+  display: flex;
+  gap: 32px;            /* ✅ horizontal spacing */
+  align-items: flex-start;
+  margin-bottom: 32px; /* ✅ vertical spacing */
+}
+
+.input-row label {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;             /* ✅ space between label & input */
+  text-align: left;
+}
+
+.input-row input,
+.input-row select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 100%;
+}
+
+
+.action-row {
+  display: flex;
+  justify-content: flex-end; /* ✅ aligns with Add Employee */
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.action-row button {
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
